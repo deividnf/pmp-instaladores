@@ -1,12 +1,12 @@
-# Contrato de Licença de Uso do Software PMP
+# Contrato de Licença de Uso do Software MODEP
 
-Versão de 24 de dezembro de 2026.
+Versão de 25 de dezembro de 2026.
 
 Este Contrato de Licença de Uso ("Contrato") é celebrado entre **70.234.955 DEIVID DO NASCIMENTO FERREIRA**,
 inscrito no CNPJ sob o nº 70.234.955/0001-99 ("Editor"), e a pessoa física ou jurídica que instala ou usa o
-**PMP - Plataforma para Modelagem de Processos** ("Usuário").
+**MODEP - Plataforma para Modelagem de Processos** ("Usuário").
 
-O PMP compreende o programa de computador, o motor que o acompanha, os instaladores, os ícones, os modelos, a
+O MODEP compreende o programa de computador, o motor que o acompanha, os instaladores, os ícones, os modelos, a
 documentação e as atualizações fornecidas pelo Editor ("Software").
 
 ## 1. Aceite
@@ -32,7 +32,7 @@ propriedade sobre o Software.
 
 ## 3. Propriedade intelectual
 
-3.1. O Software, o código-fonte e o código-objeto, a marca e o nome PMP, os ícones, as telas, os modelos e a
+3.1. O Software, o código-fonte e o código-objeto, a marca e o nome MODEP, os ícones, as telas, os modelos e a
 documentação pertencem ao Editor e são protegidos pela Lei nº 9.609/1998 (Lei do Software) e pela Lei
 nº 9.610/1998 (Direitos Autorais).
 
@@ -76,7 +76,7 @@ dados sem backup ou cuja pasta de backup esteja indisponível ou danificada.
 
 ## 6. Privacidade
 
-O tratamento de dados pessoais segue a Política de Privacidade do PMP, apresentada na primeira abertura do
+O tratamento de dados pessoais segue a Política de Privacidade do MODEP, apresentada na primeira abertura do
 Software, em conformidade com a Lei nº 13.709/2018 (LGPD).
 
 ## 7. Componentes de terceiros
@@ -119,7 +119,7 @@ desinstalar o Software e apagar as cópias que tiver.
 
 ## 12. Disposições gerais
 
-12.1. Este Contrato, os Termos de Uso e a Política de Privacidade do PMP formam o acordo completo entre as
+12.1. Este Contrato, os Termos de Uso e a Política de Privacidade do MODEP formam o acordo completo entre as
 partes sobre o Software. Em caso de conflito sobre a licença, prevalece este Contrato.
 
 12.2. Se uma cláusula for considerada inválida, as demais continuam valendo.
