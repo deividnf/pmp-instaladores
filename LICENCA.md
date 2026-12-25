@@ -1,10 +1,10 @@
 # Contrato de Licença de Uso do Software PMP
 
-Versão de 19 de dezembro de 2026.
+Versão de 24 de dezembro de 2026.
 
 Este Contrato de Licença de Uso ("Contrato") é celebrado entre **70.234.955 DEIVID DO NASCIMENTO FERREIRA**,
 inscrito no CNPJ sob o nº 70.234.955/0001-99 ("Editor"), e a pessoa física ou jurídica que instala ou usa o
-**PMP - Plataforma de Modelagem de Processos** ("Usuário").
+**PMP - Plataforma para Modelagem de Processos** ("Usuário").
 
 O PMP compreende o programa de computador, o motor que o acompanha, os instaladores, os ícones, os modelos, a
 documentação e as atualizações fornecidas pelo Editor ("Software").
@@ -68,8 +68,8 @@ ferramentas semelhantes. Recomenda-se guardar os arquivos em locais com controle
 segurança e não registrar dados pessoais sensíveis ou informações sigilosas nos fluxos.
 
 5.4. O Software oferece backup manual e automático na pasta escolhida pelo Usuário, nos tipos centralizado ou
-cumulativo, e a restauração do arquivo inteiro ou de processos selecionados. O backup automático depende de o
-computador estar ligado e, com o Software fechado, de uma tarefa agendada do Windows criada na conta do Usuário.
+cumulativo, e a restauração do arquivo inteiro ou de processos selecionados. O backup automático só
+ocorre com o arquivo aberto no Software; com ele fechado, nenhum backup automático é feito.
 Os backups não são criptografados; a escolha da pasta, a guarda, o acesso e a exclusão deles cabem ao Usuário. A
 recuperação só é possível a partir de um backup existente e íntegro, e o Editor não garante a recuperação de
 dados sem backup ou cuja pasta de backup esteja indisponível ou danificada.
@@ -129,4 +129,4 @@ partes sobre o Software. Em caso de conflito sobre a licença, prevalece este Co
 12.4. Este Contrato segue as leis da República Federativa do Brasil. Fica eleito o foro do domicílio do
 Usuário, quando consumidor; nos demais casos, o foro da comarca do domicílio do Editor.
 
-Contato: **comercial@deivid.com.br** · (19) 98250-2322.
+Contato: **comercial@deividnf.com.br** · (19) 98250-2322.
